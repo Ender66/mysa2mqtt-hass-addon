@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration/#add-on-dockerfile
 ARG BUILD_FROM
-FROM $BUILD_FROM
+ARG BUILD_FROM=ghcr.io/home-assistant/aarch64-base:latest
 
 # Set mysa2mqtt version
 ARG mysa2mqttRevision=1.2.2
